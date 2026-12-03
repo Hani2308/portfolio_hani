@@ -147,6 +147,7 @@
   .work-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap;}
   .work-title{font-size:23px;color:var(--text-on-ink);}
   .work-org{font-family:var(--mono);font-size:12px;color:var(--brass);letter-spacing:0.04em;}
+  .work-org a{color:inherit;text-decoration:underline;}
   .work-body{margin-top:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:26px;}
   @media (max-width:780px){.work-body{grid-template-columns:1fr;}}
   .work-col-label{font-family:var(--mono);font-size:11px;letter-spacing:0.1em;color:var(--text-on-ink-soft);text-transform:uppercase;margin-bottom:8px;}
@@ -466,6 +467,32 @@
           </div>
         </div>
         <div class="work-tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Python</span></div>
+      </div>
+
+      <div class="work-item">
+        <div class="work-head">
+          <div class="work-title fr">Football analytics : modèle xG et profilage recrutement</div>
+          <div class="work-title en">Football analytics: xG model and recruitment profiling</div>
+          <div class="work-org">PROJET PERSONNEL · <a href="https://github.com/Hani2308/portfolio_hani/tree/main/football-analytics" target="_blank" rel="noopener">GITHUB</a></div>
+        </div>
+        <div class="work-body">
+          <div>
+            <div class="work-col-label fr">PROBLÈME</div><div class="work-col-label en">PROBLEM</div>
+            <div class="work-col-text fr">Mesurer la qualité des occasions et repérer des profils de joueurs à partir des seules données événementielles d'une saison complète (Serie A 2015/16, 380 matchs, StatsBomb open data).</div>
+            <div class="work-col-text en">Measure chance quality and surface player profiles from the event data of a full season (Serie A 2015/16, 380 matches, StatsBomb open data).</div>
+          </div>
+          <div>
+            <div class="work-col-label fr">RÉALISÉ</div><div class="work-col-label en">BUILT</div>
+            <div class="work-col-text fr">Modèle xG entraîné de zéro (distance, angle, défenseurs dans le cône de tir et position du gardien issus des freeze frames), validé sur les 10 dernières journées. Couche recrutement : profils per-90 de 314 joueurs, percentiles par poste, shortlists par rôle.</div>
+            <div class="work-col-text en">An xG model built from scratch (distance, angle, defenders in the shot cone and keeper position from freeze frames), validated on the last 10 matchweeks. Recruitment layer: per-90 profiles for 314 players, position-group percentiles, role-based shortlists.</div>
+          </div>
+          <div>
+            <div class="work-col-label fr">RÉSULTAT</div><div class="work-col-label en">RESULT</div>
+            <div class="work-col-text result fr"><strong>AUC 0,825 et log loss 0,234</strong>, proche du xG commercial StatsBomb (0,832 / 0,229) sur les mêmes tirs.</div>
+            <div class="work-col-text result en"><strong>AUC 0.825, log loss 0.234,</strong> close to StatsBomb's commercial xG (0.832 / 0.229) on the same shots.</div>
+          </div>
+        </div>
+        <div class="work-tags"><span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">Event data</span><span class="tag">xG</span></div>
       </div>
 
       <div class="work-item">
