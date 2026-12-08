@@ -1,4 +1,0 @@
-scikit-learn==1.9.*
-fastapi>=0.110
-uvicorn>=0.29
-joblib>=1.3
